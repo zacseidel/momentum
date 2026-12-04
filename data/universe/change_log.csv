@@ -1357,3 +1357,13 @@ date,cohort,action,symbol
 2026-11-27,munger,drop,MS
 2026-12-02,munger,add,GEV
 2026-12-02,munger,drop,MCD
+2026-12-04,sp500,add,SN
+2026-12-04,sp500,add,RKT
+2026-12-04,sp500,drop,AES
+2026-12-04,sp500,drop,TECH
+2026-12-04,sp400,add,RIG
+2026-12-04,sp400,add,PAYC
+2026-12-04,sp400,drop,SN
+2026-12-04,sp400,drop,VAL
+2026-12-04,megacap,add,PANW
+2026-12-04,megacap,drop,KO
