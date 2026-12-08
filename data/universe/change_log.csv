@@ -1367,3 +1367,10 @@ date,cohort,action,symbol
 2026-12-04,sp400,drop,VAL
 2026-12-04,megacap,add,PANW
 2026-12-04,megacap,drop,KO
+2026-12-08,sp500,add,SMDS
+2026-12-08,megacap,add,KO
+2026-12-08,megacap,drop,PANW
+2026-12-08,munger,add,VZ
+2026-12-08,munger,add,MCD
+2026-12-08,munger,drop,ORCL
+2026-12-08,munger,drop,GEV
