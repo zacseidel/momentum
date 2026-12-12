@@ -1,399 +1,399 @@
 symbol,name,weight
-CASH_USD,U.S. Dollar,0.865449
-ATI,ATI Inc,0.800387
-ROIV,Roivant Sciences Ltd.,0.739589
-USFD,US Foods Holding Corp.,0.731107
-FTI,TechnipFMC plc,0.715596
-ENTG,Entegris Inc.,0.693667
-UTHR,United Therapeutics Corporation,0.692596
-XPO,XPO Inc.,0.687099
-THC,Tenet Healthcare Corporation,0.67293
-RGLD,Royal Gold Inc.,0.666101
-RS,Reliance Inc.,0.633311
-WWD,Woodward Inc.,0.62149
-ITT,ITT Inc.,0.61033
-LSCC,Lattice Semiconductor Corporation,0.590737
-SNX,TD SYNNEX Corporation,0.549581
-PR,Permian Resources Corporation Class A,0.539232
-TOST,Toast Inc. Class A,0.530756
-NVT,nVent Electric plc,0.52594
-RBA,RB Global Inc.,0.524829
-RGA,Reinsurance Group of America Incorporated,0.523565
-PFGC,Performance Food Group Co,0.519004
-APG,APi Group Corporation,0.511485
-EXEL,Exelixis Inc.,0.511277
-JLL,Jones Lang LaSalle Incorporated,0.509284
-CW,Curtiss-Wright Corporation,0.507969
-OVV,Ovintiv Inc,0.504358
-NBIX,Neurocrine Biosciences Inc.,0.499829
-DOCU,DocuSign Inc.,0.499225
-JAZZ,Jazz Pharmaceuticals Public Limited Company,0.491983
-TLN,Talen Energy Corp,0.488436
-CSL,Carlisle Companies Incorporated,0.487415
-EWBC,East West Bancorp Inc.,0.478681
-GKOS,Glaukos Corp,0.473611
-CACI,CACI International Inc Class A,0.472323
-ARMK,Aramark,0.471956
-RBC,RBC Bearings Incorporated,0.468352
-MTSI,MACOM Technology Solutions Holdings Inc.,0.454441
-WCC,WESCO International Inc.,0.447592
-TRU,TransUnion,0.444841
-MANH,Manhattan Associates Inc.,0.443553
-OHI,Omega Healthcare Investors Inc.,0.440155
-WPC,W. P. Carey Inc.,0.440016
-SUI,Sun Communities Inc.,0.439475
-SGI,Somnigroup International Inc.,0.438739
-CLH,Clean Harbors Inc.,0.431582
-MEDP,Medpace Holdings Inc.,0.425891
-CRS,Carpenter Technology Corporation,0.425083
-LECO,Lincoln Electric Holdings Inc.,0.424241
-ELAN,Elanco Animal Health Inc.,0.416114
-DT,Dynatrace Inc.,0.414993
-DINO,HF Sinclair Corporation,0.412159
-CDE,Coeur Mining Inc.,0.410034
-RNR,RenaissanceRe Holdings Ltd.,0.410009
-BURL,Burlington Stores Inc.,0.409927
-PNFP,Pinnacle Financial Partners Inc.,0.409557
-RPM,RPM International Inc.,0.40745
-WTRG,Essential Utilities Inc.,0.405131
-MKSI,MKS Inc.,0.405129
-LAMR,Lamar Advertising Company Class A,0.403829
-AHR,American Healthcare REIT Inc.,0.403557
-EHC,Encompass Health Corporation,0.402843
-TOL,Toll Brothers Inc.,0.401855
-CCK,Crown Holdings Inc.,0.397718
-EQH,Equitable Holdings Inc.,0.395944
-BJ,BJ's Wholesale Club Holdings Inc.,0.390407
-NLY,Annaly Capital Management Inc.,0.38623
-BMRN,BioMarin Pharmaceutical Inc.,0.378596
-PEN,Penumbra Inc.,0.378058
-BAH,Booz Allen Hamilton Holding Corporation Class A,0.377946
-COKE,Coca-Cola Consolidated Inc.,0.373269
-TXRH,Texas Roadhouse Inc.,0.372541
-NTNX,Nutanix Inc. Class A,0.370169
-DTM,DT Midstream Inc.,0.368054
-ELS,Equity LifeStyle Properties Inc.,0.365596
-BWXT,BWX Technologies Inc.,0.352916
-GWRE,Guidewire Software Inc.,0.346997
-GGG,Graco Inc.,0.345586
-RRC,Range Resources Corporation,0.343887
-UNM,Unum Group,0.343799
-BTSG,BrightSpring Health Services Inc.,0.343581
-MLI,Mueller Industries Inc.,0.343311
-HALO,Halozyme Therapeutics Inc.,0.341238
-R,Ryder System Inc.,0.337203
-SOLS,Solstice Advanced Materials Inc.,0.335747
-FN,Fabrinet,0.333038
-SEIC,SEI Investments Company,0.331874
-ENSG,Ensign Group Inc.,0.331256
-AR,Antero Resources Corporation,0.33062
-ACM,AECOM,0.330085
-WSO,Watsco Inc.,0.329942
-CR,Crane Company,0.32944
-MOH,Molina Healthcare Inc.,0.32915
-EVR,Evercore Inc. Class A,0.327413
-NXT,Nextpower Inc.,0.324311
-FNF,Fidelity National Financial Inc. - FNF Group,0.323295
-HZN,Bright Horizon Energy Corporation,0.322773
-FLS,Flowserve Corporation,0.320927
-RGEN,Repligen Corporation,0.32044
-OGE,OGE Energy Corp.,0.319543
-AIT,Applied Industrial Technologies Inc.,0.31864
-RRX,Regal Rexnord Corporation,0.318461
-GLPI,Gaming and Leisure Properties Inc.,0.318131
-MTZ,MasTec Inc.,0.316711
-FIVE,Five Below Inc.,0.316434
-EGP,EastGroup Properties Inc.,0.314972
-AFG,American Financial Group Inc.,0.314877
-AMH,American Homes 4 Rent Class A,0.314076
-NYT,New York Times Company Class A,0.312322
-ALSN,Allison Transmission Holdings Inc.,0.312117
-GME,GameStop Corp. Class A,0.311907
-CG,Carlyle Group Inc,0.307551
-CNH,CNH Industrial NV,0.306716
-AMG,Affiliated Managers Group Inc.,0.306616
-DCI,Donaldson Company Inc.,0.306392
-BWA,BorgWarner Inc.,0.303593
-SCI,Service Corporation International,0.30359
-TTC,Toro Company,0.301967
-AVTR,Avantor Inc.,0.300553
-ALLY,Ally Financial Inc,0.298655
-KNX,Knight-Swift Transportation Holdings Inc. Class A,0.29805
-WTS,Watts Water Technologies Inc. Class A,0.297391
-FHN,First Horizon Corporation,0.296857
-SF,Stifel Financial Corp,0.29641
-PAYC,Paycom Software Inc.,0.295765
-RIG,Transocean Ltd.,0.290362
-TTEK,Tetra Tech Inc.,0.289201
-KRYS,Krystal Biotech Inc.,0.286678
-LFUS,Littelfuse Inc.,0.286229
-AYI,Acuity Inc.,0.285276
-MOG.A,Moog Inc. Class A,0.284627
-WTFC,Wintrust Financial Corporation,0.283715
-AA,Alcoa Corporation,0.283573
-CUBE,CubeSmart,0.282846
-OC,Owens Corning,0.28151
-SMTC,Semtech Corporation,0.280091
-EAT,Brinker International Inc.,0.277851
-BRX,Brixmor Property Group Inc.,0.27738
-HUBS,HubSpot Inc.,0.276433
-PINS,Pinterest Inc. Class A,0.275654
-CTRE,CareTrust REIT Inc.,0.273354
-AGNC,AGNC Investment Corp.,0.272733
-DKS,Dick's Sporting Goods Inc.,0.272029
-SSB,SouthState Bank Corporation,0.27196
-CART,Maplebear Inc.,0.269634
-ATR,AptarGroup Inc.,0.269627
-SITM,SiTime Corporation,0.268608
-ADC,Agree Realty Corporation,0.267038
-ARW,Arrow Electronics Inc.,0.265775
-CRBG,Corebridge Financial Inc.,0.26556
-ORI,Old Republic International Corporation,0.262436
-HL,Hecla Mining Company,0.261972
-KNSL,Kinsale Capital Group Inc.,0.261122
-VOYA,Voya Financial Inc.,0.260935
-UMBF,UMB Financial Corporation,0.260254
-ONTO,Onto Innovation Inc.,0.259862
-SAIA,Saia Inc.,0.259581
-PRI,Primerica Inc.,0.258983
-ZION,Zions Bancorporation NA,0.256868
-STRL,Sterling Infrastructure Inc.,0.256781
-RMBS,Rambus Inc.,0.252978
-CFR,Cullen/Frost Bankers Inc.,0.252156
-MUSA,Murphy USA Inc.,0.252119
-AEIS,Advanced Energy Industries Inc.,0.251417
-THG,Hanover Insurance Group Inc.,0.250527
-HQY,HealthEquity Inc,0.250235
-OSK,Oshkosh Corp,0.25002
-GMED,Globus Medical Inc Class A,0.249471
-CYTK,Cytokinetics Incorporated,0.248887
-AXTA,Axalta Coating Systems Ltd.,0.247843
-IDA,IDACORP Inc.,0.246511
-WMS,Advanced Drainage Systems Inc.,0.245775
-CGNX,Cognex Corporation,0.244311
-VNOM,Viper Energy Inc.,0.244081
-REXR,Rexford Industrial Realty Inc.,0.243026
-PB,Prosperity Bancshares Inc.(R),0.241975
-SANM,Sanmina Corporation,0.240335
-SSD,Simpson Manufacturing Co. Inc.,0.240111
-QLYS,Qualys Inc.,0.238833
-ANF,Abercrombie & Fitch Co. Class A,0.238
-VMI,Valmont Industries Inc.,0.237682
-ALV,Autoliv Inc.,0.236765
-PCTY,Paylocity Holding Corp.,0.235449
-H,Hyatt Hotels Corporation Class A,0.23515
-NNN,NNN REIT Inc.,0.231677
-DAR,Darling Ingredients Inc,0.231663
-AAL,American Airlines Group Inc.,0.230605
-COLB,Columbia Banking System Inc.,0.227628
-ONB,Old National Bancorp,0.224553
-CROX,Crocs Inc.,0.223711
-SLAB,Silicon Laboratories Inc.,0.220427
-DOCN,DigitalOcean Holdings Inc.,0.220342
-VIAV,Viavi Solutions Inc,0.220176
-HLI,Houlihan Lokey Inc. Class A,0.218689
-FR,First Industrial Realty Trust Inc.,0.217242
-CHE,Chemed Corporation,0.215543
-CNM,Core & Main Inc. Class A,0.214939
-CVLT,Commvault Systems Inc.,0.21441
-FCFS,FirstCash Holdings Inc.,0.21261
-UGI,UGI Corporation,0.212179
-KEX,Kirby Corporation,0.210944
-STAG,STAG Industrial Inc.,0.210613
-ELF,e.l.f. Beauty Inc.,0.210067
-SAIC,Science Applications International Corp.,0.209855
-G,Genpact Limited,0.209716
-SPXC,SPX Technologies Inc.,0.209348
-HR,Healthcare Realty Trust Incorporated Class A,0.208627
-AM,Antero Midstream Corp.,0.208095
-NFG,National Fuel Gas Company,0.2077
-ARWR,Arrowhead Pharmaceuticals Inc.,0.20678
-CHRD,Chord Energy Corporation,0.205828
-EXLS,ExlService Holdings Inc.,0.204909
-CBSH,Commerce Bancshares Inc.,0.204376
-GATX,GATX Corporation,0.203648
-CORT,Corcept Therapeutics Incorporated.,0.202506
-TKR,Timken Company,0.20102
-BSY,Bentley Systems Incorporated Class B,0.200941
-FLR,Fluor Corporation,0.200552
-TEX,Terex Corporation,0.200108
-BIO,Bio-Rad Laboratories Inc. Class A,0.199512
-GXO,GXO Logistics Inc,0.199112
-LNTH,Lantheus Holdings Inc,0.198377
-BRKR,Bruker Corporation,0.198191
-MSA,MSA Safety Inc.,0.19808
-CMC,Commercial Metals Company,0.197421
-CLF,Cleveland-Cliffs Inc,0.196719
-WAL,Western Alliance Bancorp,0.196219
-DUOL,Duolingo Inc. Class A,0.195576
-IDCC,InterDigital Inc.,0.19534
-CELH,Celsius Holdings Inc.,0.193269
-SARO,StandardAero Inc.,0.19246
-JEF,Jefferies Financial Group Inc.,0.190166
-SWX,Southwest Gas Holdings Inc.,0.18986
-ULS,UL Solutions Inc. Class A,0.188765
-TTMI,TTM Technologies Inc.,0.188633
-CAVA,CAVA Group Inc.,0.188551
-CHDN,Churchill Downs Incorporated,0.188257
-LAD,Lithia Motors Inc.,0.187977
-NOV,NOV Inc.,0.18797
-VFC,V.F. Corporation,0.187925
-NXST,Nexstar Media Group Inc.,0.187069
-HRB,H&R Block Inc.,0.186934
-FAF,First American Financial Corporation,0.184879
-VNT,Vontier Corp,0.184656
-SIGI,Selective Insurance Group Inc.,0.184496
-VLY,Valley National Bancorp,0.18406
-AVT,Avnet Inc.,0.18294
-SIRI,SiriusXM Holdings Inc.,0.182393
-WEX,WEX Inc.,0.182157
-RLI,RLI Corp.,0.181673
-PBF,PBF Energy Inc. Class A,0.178067
-FORM,FormFactor Inc.,0.177566
-UBSI,United Bankshares Inc.,0.177526
-TXNM,TXNM Energy Inc.,0.17676
-AGCO,AGCO Corporation,0.176437
-ESNT,Essent Group Ltd.,0.174713
-WH,Wyndham Hotels & Resorts Inc.,0.174207
-HXL,Hexcel Corporation,0.173148
-HAE,Haemonetics Corporation,0.173017
-RYN,Rayonier Inc.,0.17241
-VNO,Vornado Realty Trust,0.171781
-FCN,FTI Consulting Inc.,0.170307
-FBIN,Fortune Brands Innovations Inc.,0.170276
-MTDR,Matador Resources Company,0.169903
-SBRA,Sabra Health Care REIT Inc.,0.169103
-NJR,New Jersey Resources Corporation,0.167931
-EXP,Eagle Materials Inc.,0.167927
-AAON,AAON Inc.,0.167805
-MP,MP Materials Corp Class A,0.166846
-FNB,F.N.B. Corporation,0.166516
-OLLI,Ollie's Bargain Outlet Holdings Inc,0.166267
-GBCI,Glacier Bancorp Inc.,0.165769
-ORA,Ormat Technologies Inc.,0.165501
-KTOS,Kratos Defense & Security Solutions Inc.,0.165496
-ST,Sensata Technologies Holding PLC,0.165205
-INGR,Ingredion Incorporated,0.164935
-MIDD,Middleby Corporation,0.163173
-POR,Portland General Electric Company,0.162307
-MTG,MGIC Investment Corporation,0.16145
-LIVN,LivaNova Plc,0.161335
-DBX,Dropbox Inc. Class A,0.160764
-TREX,Trex Company Inc.,0.160534
-OGS,ONE Gas Inc.,0.159982
-CTVA,Corteva Inc,0.15885
-CNX,CNX Resources Corporation,0.15844
-DY,Dycom Industries Inc.,0.15844
-NEU,NewMarket Corporation,0.157754
-BCO,Brink's Company,0.157361
-RYAN,Ryan Specialty Holdings Inc. Class A,0.157328
-CRUS,Cirrus Logic Inc.,0.157073
-LSTR,Landstar System Inc.,0.155998
-APPF,AppFolio Inc Class A,0.155068
-HOMB,Home BancShares Inc.,0.153318
-M,Macy's Inc.,0.152772
-CNO,CNO Financial Group Inc.,0.152656
-LPX,Louisiana-Pacific Corporation,0.149986
-VVV,Valvoline Inc.,0.149873
-TNL,Travel + Leisure Co.,0.148974
-FND,Floor & Decor Holdings Inc. Class A,0.148957
-SR,Spire Inc.,0.148436
-WMG,Warner Music Group Corp. Class A,0.148418
-LEA,Lear Corporation,0.148254
-KRG,Kite Realty Group Trust,0.147864
-BILL,BILL Holdings Inc.,0.147689
-CUZ,Cousins Properties Incorporated,0.145015
-MSM,MSC Industrial Direct Co. Inc. Class A,0.144444
-SFM,Sprouts Farmers Market Inc.,0.143267
-SHC,Sotera Health Company,0.142928
-BC,Brunswick Corporation,0.142351
-KBR,KBR Inc.,0.142131
-ENS,EnerSys,0.14192
-SON,Sonoco Products Company,0.141451
-MTN,Vail Resorts Inc.,0.141368
-CHWY,Chewy Inc. Class A,0.14125
-OPCH,Option Care Health Inc,0.139842
-ESAB,ESAB Corporation,0.139255
-BROS,Dutch Bros Inc. Class A,0.137977
-EPR,EPR Properties,0.137947
-NOVT,Novanta Inc,0.13768
-AN,AutoNation Inc.,0.137679
-OZK,Bank OZK,0.137655
-MORN,Morningstar Inc.,0.13708
-SYNA,Synaptics Incorporated,0.134095
-ASB,Associated Banc-Corp,0.132032
-GAP,Gap Inc.,0.131779
-HWC,Hancock Whitney Corporation,0.131699
-UFPI,UFP Industries Inc.,0.131463
-EXPO,Exponent Inc.,0.131148
-FHI,Federated Hermes Inc. Class B,0.131009
-PVH,PVH Corp.,0.130895
-MUR,Murphy Oil Corporation,0.129196
-PLNT,Planet Fitness Inc. Class A,0.127213
-PATH,UiPath Inc. Class A,0.126571
-WING,Wingstop Inc.,0.126122
-AVNT,Avient Corporation,0.125708
-MAT,Mattel Inc.,0.125512
-GNTX,Gentex Corporation,0.124681
-ACI,Albertsons Companies Inc. Class A,0.124678
-GHC,Graham Holdings Co. Class B,0.121343
-BDC,Belden Inc.,0.120186
-KRC,Kilroy Realty Corporation,0.118476
-AMKR,Amkor Technology Inc.,0.116792
-TXCP,Texas Capital Bancshares Inc.,0.115626
-ALK,Alaska Air Group Inc.,0.115307
-DOCS,Doximity Inc. Class A,0.113937
-THO,Thor Industries Inc.,0.11348
-BYD,Boyd Gaming Corporation,0.113412
-NVST,Envista Holdings Corp.,0.112575
-KD,Kyndryl Holdings Incorporation,0.112524
-PAG,Penske Automotive Group Inc.,0.112378
-AVAV,AeroVironment Inc.,0.111935
-STWD,Starwood Property Trust Inc.,0.111493
-ALGM,Allegro MicroSystems Inc.,0.109712
-CBT,Cabot Corporation,0.109252
-SLGN,Silgan Holdings Inc.,0.108606
-FFIN,First Financial Bankshares Inc,0.106806
-IRT,Independence Realty Trust Inc.,0.104567
-PK,Park Hotels & Resorts Inc.,0.102934
-CDP,COPT Defense Properties,0.102468
-IESC,IES Holdings Inc.,0.102094
-BBWI,Bath & Body Works Inc.,0.10203
-GPK,Graphic Packaging Holding Company,0.10094
-PII,Polaris Inc.,0.100105
-MMS,MAXIMUS Inc.,0.099866
-HOG,Harley-Davidson Inc.,0.099176
-IBOC,International Bancshares Corporation,0.09865
-HLNE,Hamilton Lane Incorporated Class A,0.098331
-ASH,Ashland Inc.,0.097635
-VICR,Vicor Corporation,0.097005
-DLB,Dolby Laboratories Inc. Class A,0.096622
-PSN,Parsons Corporation,0.095688
-OLED,Universal Display Corporation,0.093584
-HIMS,Hims & Hers Health Inc. Class A,0.091066
-POST,Post Holdings Inc.,0.088622
-FLG,Flagstar Bank National Association,0.088357
-KNF,Knife River Corporation,0.0877
-SLM,SLM Corp,0.086367
-LOPE,Grand Canyon Education Inc.,0.084063
-KBH,KB Home,0.083975
-CXT,Crane NXT Co.,0.083236
-SMG,Scotts Miracle-Gro Company Class A,0.080762
-YETI,YETI Holdings Inc.,0.078731
-CHH,Choice Hotels International Inc.,0.076393
-HGV,Hilton Grand Vacations Inc.,0.074469
-PEGA,Pegasystems Inc.,0.074409
-EEFT,Euronet Worldwide Inc.,0.072306
-VC,Visteon Corporation,0.071342
-CAR,Avis Budget Group Inc.,0.071169
-FOUR,Shift4 Payments Inc. Class A,0.070204
-MZTI,Marzetti Company,0.067509
-BHF,Brighthouse Financial Inc.,0.06113
-WLK,Westlake Corporation,0.058487
-XRAY,DENTSPLY SIRONA Inc.,0.050545
-IPGP,IPG Photonics Corporation,0.050104
-GEF,Greif Inc Class A,0.049363
-COLM,Columbia Sportswear Company,0.045042
-WHR,Whirlpool Corporation,0.044728
-RH,RH,0.041695
-PPC,Pilgrim's Pride Corporation,0.037989
+CASH_USD,U.S. Dollar,0.902867
+ATI,ATI Inc,0.828898
+USFD,US Foods Holding Corp.,0.741329
+FTI,TechnipFMC plc,0.722174
+ROIV,Roivant Sciences Ltd.,0.714592
+UTHR,United Therapeutics Corporation,0.713029
+THC,Tenet Healthcare Corporation,0.68387
+XPO,XPO Inc.,0.677234
+RGLD,Royal Gold Inc.,0.676024
+WWD,Woodward Inc.,0.633657
+ENTG,Entegris Inc.,0.627309
+RS,Reliance Inc.,0.614172
+ITT,ITT Inc.,0.602765
+LSCC,Lattice Semiconductor Corporation,0.592364
+SNX,TD SYNNEX Corporation,0.551743
+NVT,nVent Electric plc,0.538716
+PR,Permian Resources Corporation Class A,0.538476
+PFGC,Performance Food Group Co,0.533737
+CW,Curtiss-Wright Corporation,0.531906
+RBA,RB Global Inc.,0.520322
+EXEL,Exelixis Inc.,0.517577
+NBIX,Neurocrine Biosciences Inc.,0.512611
+TOST,Toast Inc. Class A,0.508068
+APG,APi Group Corporation,0.506169
+OVV,Ovintiv Inc,0.504735
+JLL,Jones Lang LaSalle Incorporated,0.502101
+RGA,Reinsurance Group of America Incorporated,0.498462
+JAZZ,Jazz Pharmaceuticals Public Limited Company,0.490341
+CACI,CACI International Inc Class A,0.487646
+TLN,Talen Energy Corp,0.486503
+DOCU,DocuSign Inc.,0.484929
+CSL,Carlisle Companies Incorporated,0.4846
+EWBC,East West Bancorp Inc.,0.473486
+RBC,RBC Bearings Incorporated,0.466351
+ARMK,Aramark,0.464644
+MTSI,MACOM Technology Solutions Holdings Inc.,0.4608
+GKOS,Glaukos Corp,0.458259
+CRS,Carpenter Technology Corporation,0.456814
+WPC,W. P. Carey Inc.,0.453156
+WCC,WESCO International Inc.,0.443598
+MANH,Manhattan Associates Inc.,0.441889
+OHI,Omega Healthcare Investors Inc.,0.440632
+SUI,Sun Communities Inc.,0.439043
+SGI,Somnigroup International Inc.,0.431357
+TRU,TransUnion,0.430143
+CLH,Clean Harbors Inc.,0.429147
+ELAN,Elanco Animal Health Inc.,0.427116
+MEDP,Medpace Holdings Inc.,0.419624
+LECO,Lincoln Electric Holdings Inc.,0.419281
+LAMR,Lamar Advertising Company Class A,0.413616
+WTRG,Essential Utilities Inc.,0.412492
+DT,Dynatrace Inc.,0.411446
+BURL,Burlington Stores Inc.,0.410248
+RNR,RenaissanceRe Holdings Ltd.,0.410129
+AHR,American Healthcare REIT Inc.,0.40763
+DINO,HF Sinclair Corporation,0.406441
+NLY,Annaly Capital Management Inc.,0.403426
+EHC,Encompass Health Corporation,0.403267
+BAH,Booz Allen Hamilton Holding Corporation Class A,0.402658
+RPM,RPM International Inc.,0.402333
+BJ,BJ's Wholesale Club Holdings Inc.,0.402028
+CCK,Crown Holdings Inc.,0.397499
+MKSI,MKS Inc.,0.39546
+PNFP,Pinnacle Financial Partners Inc.,0.395097
+TOL,Toll Brothers Inc.,0.394856
+CDE,Coeur Mining Inc.,0.394704
+BMRN,BioMarin Pharmaceutical Inc.,0.393308
+PEN,Penumbra Inc.,0.386716
+NTNX,Nutanix Inc. Class A,0.381305
+TXRH,Texas Roadhouse Inc.,0.375088
+EQH,Equitable Holdings Inc.,0.37134
+DTM,DT Midstream Inc.,0.3681
+ELS,Equity LifeStyle Properties Inc.,0.366191
+COKE,Coca-Cola Consolidated Inc.,0.356786
+RRC,Range Resources Corporation,0.356703
+FN,Fabrinet,0.356024
+BTSG,BrightSpring Health Services Inc.,0.353214
+BWXT,BWX Technologies Inc.,0.352758
+HALO,Halozyme Therapeutics Inc.,0.3492
+GGG,Graco Inc.,0.343382
+MLI,Mueller Industries Inc.,0.340929
+ENSG,Ensign Group Inc.,0.339851
+AR,Antero Resources Corporation,0.338116
+MOH,Molina Healthcare Inc.,0.336953
+GWRE,Guidewire Software Inc.,0.336443
+RRX,Regal Rexnord Corporation,0.335719
+WSO,Watsco Inc.,0.332083
+RGEN,Repligen Corporation,0.330023
+SEIC,SEI Investments Company,0.327057
+FNF,Fidelity National Financial Inc. - FNF Group,0.326907
+SOLS,Solstice Advanced Materials Inc.,0.326673
+CR,Crane Company,0.326507
+UNM,Unum Group,0.324468
+FIVE,Five Below Inc.,0.324062
+GLPI,Gaming and Leisure Properties Inc.,0.323586
+R,Ryder System Inc.,0.322488
+NYT,New York Times Company Class A,0.321919
+EVR,Evercore Inc. Class A,0.32145
+HZN,Bright Horizon Energy Corporation,0.321277
+ACM,AECOM,0.321266
+OGE,OGE Energy Corp.,0.321196
+AMH,American Homes 4 Rent Class A,0.317155
+AFG,American Financial Group Inc.,0.31683
+MTZ,MasTec Inc.,0.316489
+AIT,Applied Industrial Technologies Inc.,0.316204
+NXT,Nextpower Inc.,0.315831
+EGP,EastGroup Properties Inc.,0.315327
+GME,GameStop Corp. Class A,0.314186
+FLS,Flowserve Corporation,0.314058
+AMG,Affiliated Managers Group Inc.,0.313939
+OC,Owens Corning,0.31385
+ALSN,Allison Transmission Holdings Inc.,0.309803
+SCI,Service Corporation International,0.306974
+DCI,Donaldson Company Inc.,0.305188
+CNH,CNH Industrial NV,0.301765
+BWA,BorgWarner Inc.,0.301632
+CG,Carlyle Group Inc,0.301174
+FHN,First Horizon Corporation,0.300984
+ALLY,Ally Financial Inc,0.29684
+PAYC,Paycom Software Inc.,0.296657
+RIG,Transocean Ltd.,0.296082
+TTC,Toro Company,0.295406
+KNX,Knight-Swift Transportation Holdings Inc. Class A,0.293959
+WTS,Watts Water Technologies Inc. Class A,0.291463
+SF,Stifel Financial Corp,0.289631
+SITM,SiTime Corporation,0.287942
+TTEK,Tetra Tech Inc.,0.287762
+AGNC,AGNC Investment Corp.,0.287075
+MOG.A,Moog Inc. Class A,0.285833
+KRYS,Krystal Biotech Inc.,0.285497
+PINS,Pinterest Inc. Class A,0.284655
+LFUS,Littelfuse Inc.,0.284237
+SMTC,Semtech Corporation,0.282337
+CUBE,CubeSmart,0.282023
+AA,Alcoa Corporation,0.281389
+AYI,Acuity Inc.,0.280107
+BRX,Brixmor Property Group Inc.,0.279559
+AVTR,Avantor Inc.,0.279097
+WTFC,Wintrust Financial Corporation,0.277923
+CTRE,CareTrust REIT Inc.,0.276734
+CART,Maplebear Inc.,0.274569
+ADC,Agree Realty Corporation,0.272827
+EAT,Brinker International Inc.,0.269794
+SSB,SouthState Bank Corporation,0.26864
+ATR,AptarGroup Inc.,0.268105
+ARW,Arrow Electronics Inc.,0.267719
+KNSL,Kinsale Capital Group Inc.,0.264771
+HUBS,HubSpot Inc.,0.263837
+DKS,Dick's Sporting Goods Inc.,0.261549
+ORI,Old Republic International Corporation,0.261217
+UMBF,UMB Financial Corporation,0.260658
+RMBS,Rambus Inc.,0.257623
+MUSA,Murphy USA Inc.,0.257117
+SAIA,Saia Inc.,0.256495
+STRL,Sterling Infrastructure Inc.,0.2562
+SANM,Sanmina Corporation,0.256098
+HQY,HealthEquity Inc,0.25342
+ZION,Zions Bancorporation NA,0.253417
+HL,Hecla Mining Company,0.252617
+AEIS,Advanced Energy Industries Inc.,0.252026
+ONTO,Onto Innovation Inc.,0.251429
+GMED,Globus Medical Inc Class A,0.250927
+THG,Hanover Insurance Group Inc.,0.250209
+PRI,Primerica Inc.,0.24929
+CRBG,Corebridge Financial Inc.,0.248982
+OSK,Oshkosh Corp,0.247726
+VNOM,Viper Energy Inc.,0.247006
+VOYA,Voya Financial Inc.,0.246686
+WMS,Advanced Drainage Systems Inc.,0.246537
+IDA,IDACORP Inc.,0.244117
+CFR,Cullen/Frost Bankers Inc.,0.243832
+ALV,Autoliv Inc.,0.242491
+H,Hyatt Hotels Corporation Class A,0.242449
+AXTA,Axalta Coating Systems Ltd.,0.242033
+ANF,Abercrombie & Fitch Co. Class A,0.241536
+QLYS,Qualys Inc.,0.240911
+PB,Prosperity Bancshares Inc.(R),0.23956
+AAL,American Airlines Group Inc.,0.238636
+CGNX,Cognex Corporation,0.23765
+PCTY,Paylocity Holding Corp.,0.236437
+REXR,Rexford Industrial Realty Inc.,0.236002
+NNN,NNN REIT Inc.,0.235785
+VMI,Valmont Industries Inc.,0.234785
+DAR,Darling Ingredients Inc,0.23419
+SSD,Simpson Manufacturing Co. Inc.,0.233872
+SLAB,Silicon Laboratories Inc.,0.229174
+VIAV,Viavi Solutions Inc,0.228023
+COLB,Columbia Banking System Inc.,0.226402
+DOCN,DigitalOcean Holdings Inc.,0.22567
+CROX,Crocs Inc.,0.224705
+ONB,Old National Bancorp,0.222912
+CYTK,Cytokinetics Incorporated,0.221838
+CNM,Core & Main Inc. Class A,0.217746
+FR,First Industrial Realty Trust Inc.,0.216923
+HR,Healthcare Realty Trust Incorporated Class A,0.213336
+CVLT,Commvault Systems Inc.,0.213303
+SPXC,SPX Technologies Inc.,0.21314
+UGI,UGI Corporation,0.212936
+HLI,Houlihan Lokey Inc. Class A,0.212935
+SAIC,Science Applications International Corp.,0.212325
+AM,Antero Midstream Corp.,0.212102
+STAG,STAG Industrial Inc.,0.211106
+FCFS,FirstCash Holdings Inc.,0.210534
+NFG,National Fuel Gas Company,0.209956
+G,Genpact Limited,0.209102
+CHE,Chemed Corporation,0.20748
+CHRD,Chord Energy Corporation,0.206741
+EXLS,ExlService Holdings Inc.,0.206367
+KEX,Kirby Corporation,0.205462
+TKR,Timken Company,0.204841
+ELF,e.l.f. Beauty Inc.,0.204838
+IDCC,InterDigital Inc.,0.203877
+CBSH,Commerce Bancshares Inc.,0.203443
+LNTH,Lantheus Holdings Inc,0.203152
+ARWR,Arrowhead Pharmaceuticals Inc.,0.202867
+MSA,MSA Safety Inc.,0.202382
+CORT,Corcept Therapeutics Incorporated.,0.200329
+GATX,GATX Corporation,0.198537
+BSY,Bentley Systems Incorporated Class B,0.198479
+WAL,Western Alliance Bancorp,0.196654
+TEX,Terex Corporation,0.196506
+GXO,GXO Logistics Inc,0.196433
+FLR,Fluor Corporation,0.196278
+BIO,Bio-Rad Laboratories Inc. Class A,0.194927
+DUOL,Duolingo Inc. Class A,0.19411
+CELH,Celsius Holdings Inc.,0.193529
+NOV,NOV Inc.,0.193089
+SARO,StandardAero Inc.,0.193027
+TTMI,TTM Technologies Inc.,0.191977
+LAD,Lithia Motors Inc.,0.191429
+CAVA,CAVA Group Inc.,0.190613
+SWX,Southwest Gas Holdings Inc.,0.189178
+ULS,UL Solutions Inc. Class A,0.18873
+CLF,Cleveland-Cliffs Inc,0.188624
+KTOS,Kratos Defense & Security Solutions Inc.,0.188532
+CHDN,Churchill Downs Incorporated,0.188251
+CMC,Commercial Metals Company,0.188162
+NXST,Nexstar Media Group Inc.,0.187928
+FAF,First American Financial Corporation,0.187551
+HRB,H&R Block Inc.,0.18692
+BRKR,Bruker Corporation,0.185244
+AVT,Avnet Inc.,0.184955
+SIGI,Selective Insurance Group Inc.,0.18433
+CHWY,Chewy Inc. Class A,0.183155
+VFC,V.F. Corporation,0.183143
+SIRI,SiriusXM Holdings Inc.,0.182343
+TXNM,TXNM Energy Inc.,0.181429
+RLI,RLI Corp.,0.18098
+VLY,Valley National Bancorp,0.180742
+JEF,Jefferies Financial Group Inc.,0.180606
+PBF,PBF Energy Inc. Class A,0.178718
+WH,Wyndham Hotels & Resorts Inc.,0.178546
+VNT,Vontier Corp,0.177389
+UBSI,United Bankshares Inc.,0.176477
+OLLI,Ollie's Bargain Outlet Holdings Inc,0.175524
+VNO,Vornado Realty Trust,0.175183
+FCN,FTI Consulting Inc.,0.174762
+AAON,AAON Inc.,0.174672
+FORM,FormFactor Inc.,0.173452
+HAE,Haemonetics Corporation,0.173393
+HXL,Hexcel Corporation,0.17328
+WEX,WEX Inc.,0.172251
+ESNT,Essent Group Ltd.,0.172059
+AGCO,AGCO Corporation,0.170188
+SBRA,Sabra Health Care REIT Inc.,0.169889
+FBIN,Fortune Brands Innovations Inc.,0.169546
+NJR,New Jersey Resources Corporation,0.169462
+MTDR,Matador Resources Company,0.169169
+RYN,Rayonier Inc.,0.168381
+EXP,Eagle Materials Inc.,0.168173
+FNB,F.N.B. Corporation,0.167305
+MP,MP Materials Corp Class A,0.165584
+INGR,Ingredion Incorporated,0.164659
+GBCI,Glacier Bancorp Inc.,0.164491
+ST,Sensata Technologies Holding PLC,0.164097
+LIVN,LivaNova Plc,0.163778
+OGS,ONE Gas Inc.,0.163733
+MTG,MGIC Investment Corporation,0.162657
+POR,Portland General Electric Company,0.162342
+AVAV,AeroVironment Inc.,0.161267
+NEU,NewMarket Corporation,0.161264
+DBX,Dropbox Inc. Class A,0.16079
+TREX,Trex Company Inc.,0.159842
+CTVA,Corteva Inc,0.158922
+CNX,CNX Resources Corporation,0.158374
+MIDD,Middleby Corporation,0.158341
+CRUS,Cirrus Logic Inc.,0.157469
+LSTR,Landstar System Inc.,0.156404
+BCO,Brink's Company,0.15566
+DY,Dycom Industries Inc.,0.155612
+RYAN,Ryan Specialty Holdings Inc. Class A,0.155008
+TNL,Travel + Leisure Co.,0.153102
+HOMB,Home BancShares Inc.,0.152841
+BILL,BILL Holdings Inc.,0.15181
+APPF,AppFolio Inc Class A,0.15145
+M,Macy's Inc.,0.151381
+ORA,Ormat Technologies Inc.,0.151059
+WMG,Warner Music Group Corp. Class A,0.150575
+KRG,Kite Realty Group Trust,0.150131
+FND,Floor & Decor Holdings Inc. Class A,0.150081
+SR,Spire Inc.,0.149854
+LEA,Lear Corporation,0.149201
+CNO,CNO Financial Group Inc.,0.147014
+VVV,Valvoline Inc.,0.146348
+LPX,Louisiana-Pacific Corporation,0.146303
+CUZ,Cousins Properties Incorporated,0.146135
+KBR,KBR Inc.,0.144761
+OPCH,Option Care Health Inc,0.144082
+ENS,EnerSys,0.143563
+MTN,Vail Resorts Inc.,0.143358
+MSM,MSC Industrial Direct Co. Inc. Class A,0.143281
+SFM,Sprouts Farmers Market Inc.,0.142993
+SHC,Sotera Health Company,0.141433
+AN,AutoNation Inc.,0.140909
+EPR,EPR Properties,0.139558
+SON,Sonoco Products Company,0.138625
+NOVT,Novanta Inc,0.138454
+BC,Brunswick Corporation,0.138197
+MORN,Morningstar Inc.,0.13787
+SYNA,Synaptics Incorporated,0.137746
+OZK,Bank OZK,0.137038
+EXPO,Exponent Inc.,0.133263
+GAP,Gap Inc.,0.133072
+ESAB,ESAB Corporation,0.13294
+PVH,PVH Corp.,0.131876
+ASB,Associated Banc-Corp,0.131467
+BROS,Dutch Bros Inc. Class A,0.131016
+FHI,Federated Hermes Inc. Class B,0.129845
+HWC,Hancock Whitney Corporation,0.129316
+UFPI,UFP Industries Inc.,0.128615
+GNTX,Gentex Corporation,0.126068
+MAT,Mattel Inc.,0.124863
+MUR,Murphy Oil Corporation,0.124673
+PLNT,Planet Fitness Inc. Class A,0.124473
+WING,Wingstop Inc.,0.124016
+ACI,Albertsons Companies Inc. Class A,0.121185
+BDC,Belden Inc.,0.120625
+AVNT,Avient Corporation,0.11981
+ALK,Alaska Air Group Inc.,0.119334
+KRC,Kilroy Realty Corporation,0.119188
+GHC,Graham Holdings Co. Class B,0.118461
+PATH,UiPath Inc. Class A,0.117161
+BYD,Boyd Gaming Corporation,0.116339
+PAG,Penske Automotive Group Inc.,0.11528
+TXCP,Texas Capital Bancshares Inc.,0.114624
+STWD,Starwood Property Trust Inc.,0.1144
+AMKR,Amkor Technology Inc.,0.113586
+DOCS,Doximity Inc. Class A,0.113529
+NVST,Envista Holdings Corp.,0.11262
+ALGM,Allegro MicroSystems Inc.,0.112243
+KD,Kyndryl Holdings Incorporation,0.109146
+THO,Thor Industries Inc.,0.108771
+CBT,Cabot Corporation,0.107566
+CDP,COPT Defense Properties,0.107102
+FFIN,First Financial Bankshares Inc,0.106786
+SLGN,Silgan Holdings Inc.,0.105751
+IRT,Independence Realty Trust Inc.,0.105212
+PSN,Parsons Corporation,0.104139
+PK,Park Hotels & Resorts Inc.,0.103223
+MMS,MAXIMUS Inc.,0.102693
+IESC,IES Holdings Inc.,0.101705
+DLB,Dolby Laboratories Inc. Class A,0.100628
+ASH,Ashland Inc.,0.100054
+HOG,Harley-Davidson Inc.,0.098016
+BBWI,Bath & Body Works Inc.,0.097866
+IBOC,International Bancshares Corporation,0.097576
+PII,Polaris Inc.,0.096055
+GPK,Graphic Packaging Holding Company,0.095445
+HLNE,Hamilton Lane Incorporated Class A,0.09374
+OLED,Universal Display Corporation,0.093445
+VICR,Vicor Corporation,0.092838
+KNF,Knife River Corporation,0.091061
+POST,Post Holdings Inc.,0.089088
+FLG,Flagstar Bank National Association,0.086317
+HIMS,Hims & Hers Health Inc. Class A,0.085896
+SLM,SLM Corp,0.085409
+LOPE,Grand Canyon Education Inc.,0.083602
+CXT,Crane NXT Co.,0.082341
+KBH,KB Home,0.081583
+PEGA,Pegasystems Inc.,0.077812
+CHH,Choice Hotels International Inc.,0.077694
+YETI,YETI Holdings Inc.,0.077445
+SMG,Scotts Miracle-Gro Company Class A,0.07718
+HGV,Hilton Grand Vacations Inc.,0.075973
+CAR,Avis Budget Group Inc.,0.0721
+VC,Visteon Corporation,0.071606
+EEFT,Euronet Worldwide Inc.,0.071156
+FOUR,Shift4 Payments Inc. Class A,0.068222
+MZTI,Marzetti Company,0.066999
+WLK,Westlake Corporation,0.057185
+BHF,Brighthouse Financial Inc.,0.055971
+IPGP,IPG Photonics Corporation,0.05368
+GEF,Greif Inc Class A,0.047434
+XRAY,DENTSPLY SIRONA Inc.,0.047424
+COLM,Columbia Sportswear Company,0.045765
+WHR,Whirlpool Corporation,0.040744
+RH,RH,0.039422
+PPC,Pilgrim's Pride Corporation,0.037581
