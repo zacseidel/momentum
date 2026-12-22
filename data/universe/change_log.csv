@@ -1386,3 +1386,11 @@ date,cohort,action,symbol
 2026-12-18,munger,add,ORCL
 2026-12-18,munger,drop,VZ
 2026-12-18,munger,drop,MCD
+2026-12-22,sp500,add,ROIV
+2026-12-22,sp500,add,LNG
+2026-12-22,sp500,drop,MOS
+2026-12-22,sp500,drop,ARE
+2026-12-22,sp400,add,LTH
+2026-12-22,sp400,add,TGTX
+2026-12-22,sp400,drop,WHR
+2026-12-22,sp400,drop,ROIV
